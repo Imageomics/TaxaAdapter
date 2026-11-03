@@ -108,10 +108,11 @@ img {
   background-color: var(--dark-color) !important;
 }
 
-.hugging-face-logo {
-  font-family: system-ui, sans-serif;
-  font-size: 1.15rem;
-  line-height: 1;
+.hugging-face-logo img {
+  width: 1.4rem;
+  height: 1.4rem;
+  border-radius: 0;
+  box-shadow: none;
 }
 
 .paper-update-note {
