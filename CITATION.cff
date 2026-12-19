@@ -1,0 +1,178 @@
+cff-version: 1.0.0
+message: >-
+  If you use TaxaAdapter, please cite the associated paper using the preferred citation below.
+type: software
+title: TaxaAdapter
+abstract: >-
+  Generating images across the Tree of Life is difficult: there are over 10M distinct
+  species on Earth, many of which are highly visually similar. Recent work has made
+  progress on this challenging task by utilizing Linnean taxonomic hierarchy information
+  to relate species, but this alone provides weak visual guidance: it is defined by what
+  is genetically related, not necessarily what is visually similar. We posit that taxonomy
+  is most useful for this task when it is additionally and explicitly aligned with visual
+  similarity. Building on recent Vision Taxonomy Models (VTMs), e.g., BioCLIP and TaxaBind,
+  which provide image-aligned embeddings of taxonomic hierarchy, we propose TaxaAdapter,
+  a plug-in that injects VTM-derived embeddings into a frozen text-to-image diffusion model
+  via taxonomy-text dual conditioning. Concretely, we feed taxonomy-image-aligned embeddings
+  as an auxiliary control stream, making synthesis taxonomy-aware while preserving CLIP's
+  flexible text prompting capabilities for attributes such as background, pose, and context.
+  Extensive experiments demonstrate that TaxaAdapter consistently improves morphology
+  fidelity and species-identity accuracy over strong baselines, with a cleaner architecture
+  and training recipe. Our results show that coupling diffusion models with pretrained VTMs
+  closes the gap between taxonomic hierarchy and visual similarity between species and
+  offers a practical route to scalable, fine-grained species synthesis.
+authors:
+  - family-names: Khurana
+    given-names: Mridul
+  - family-names: Monsefi
+    given-names: Amin Karimi
+  - family-names: Lee
+    given-names: Justin
+  - family-names: Sawhney
+    given-names: Medha
+  - family-names: Carlyn
+    given-names: David
+  - family-names: Chae
+    given-names: Julia
+  - family-names: Gu
+    given-names: Jianyang
+  - family-names: Ramnath
+    given-names: Rajiv
+  - family-names: Beery
+    given-names: Sara
+  - family-names: Chao
+    given-names: Wei-Lun
+  - family-names: Karpatne
+    given-names: Anuj
+  - family-names: Zhang
+    given-names: Cheng
+repository-code: https://github.com/Imageomics/TaxaAdapter
+url: https://imageomics.github.io/TaxaAdapter/
+version: 1.0.0
+license: MIT
+keywords:
+  - image generation
+  - diffusion models
+  - fine-grained species generation
+  - tree of life
+  - taxonomy
+  - vision taxonomy models
+  - biodiversity
+preferred-citation:
+  type: article
+  title: 'TaxaAdapter: Scaling Fine-grained Species Image Generation to the Tree of Life'
+  journal: 'arXiv preprint arXiv:2603.26128'
+  year: 2026
+  url: https://arxiv.org/abs/2603.26128
+  doi: 10.48550/arXiv.2603.26128
+  notes: Accepted to NeurIPS 2026.
+  identifiers:
+    - type: other
+      description: arXiv identifier
+      value: '2603.26128'
+  authors:
+    - family-names: Khurana
+      given-names: Mridul
+    - family-names: Monsefi
+      given-names: Amin Karimi
+    - family-names: Lee
+      given-names: Justin
+    - family-names: Sawhney
+      given-names: Medha
+    - family-names: Carlyn
+      given-names: David
+    - family-names: Chae
+      given-names: Julia
+    - family-names: Gu
+      given-names: Jianyang
+    - family-names: Ramnath
+      given-names: Rajiv
+    - family-names: Beery
+      given-names: Sara
+    - family-names: Chao
+      given-names: Wei-Lun
+    - family-names: Karpatne
+      given-names: Anuj
+    - family-names: Zhang
+      given-names: Cheng
+references:
+  # The adapter modules in taxa_adapter/ are adapted from the IP-Adapter codebase.
+  - type: article
+    title: 'IP-Adapter: Text Compatible Image Prompt Adapter for Text-to-Image Diffusion Models'
+    authors:
+      - family-names: Ye
+        given-names: Hu
+      - family-names: Zhang
+        given-names: Jun
+      - family-names: Liu
+        given-names: Sibo
+      - family-names: Han
+        given-names: Xiao
+      - family-names: Yang
+        given-names: Wei
+    journal: 'arXiv preprint arXiv:2308.06721'
+    year: 2023
+    url: https://arxiv.org/abs/2308.06721
+    doi: 10.48550/arXiv.2308.06721
+    repository-code: https://github.com/tencent-ailab/IP-Adapter
+  # Vision taxonomy model (imageomics/bioclip-2) used for taxonomy conditioning.
+  - type: conference-paper
+    title: 'BioCLIP 2: Emergent Properties from Scaling Hierarchical Contrastive Learning'
+    authors:
+      - family-names: Gu
+        given-names: Jianyang
+      - family-names: Stevens
+        given-names: Samuel
+      - family-names: Campolongo
+        given-names: Elizabeth G.
+      - family-names: Thompson
+        given-names: Matthew J.
+      - family-names: Zhang
+        given-names: Net
+      - family-names: Wu
+        given-names: Jiaman
+      - family-names: Kopanev
+        given-names: Andrei
+      - family-names: Mai
+        given-names: Zheda
+      - family-names: White
+        given-names: Alexander E.
+      - family-names: Balhoff
+        given-names: James
+      - family-names: Dahdul
+        given-names: Wasila
+      - family-names: Rubenstein
+        given-names: Daniel
+      - family-names: Lapp
+        given-names: Hilmar
+      - family-names: Berger-Wolf
+        given-names: Tanya
+      - family-names: Chao
+        given-names: Wei-Lun
+      - family-names: Su
+        given-names: Yu
+    collection-title: Advances in Neural Information Processing Systems
+    volume: 38
+    start: 102778
+    end: 102811
+    year: 2025
+    url: https://arxiv.org/abs/2505.23883
+    repository-code: https://github.com/Imageomics/bioclip-2
+  # Vision taxonomy model (MVRL/taxabind-config) used for taxonomy conditioning.
+  - type: conference-paper
+    title: 'TaxaBind: A Unified Embedding Space for Ecological Applications'
+    authors:
+      - family-names: Sastry
+        given-names: Srikumar
+      - family-names: Khanal
+        given-names: Subash
+      - family-names: Dhakal
+        given-names: Aayush
+      - family-names: Ahmad
+        given-names: Adeel
+      - family-names: Jacobs
+        given-names: Nathan
+    collection-title: IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+    year: 2025
+    url: https://arxiv.org/abs/2411.00683
+    repository-code: https://github.com/mvrl/TaxaBind
